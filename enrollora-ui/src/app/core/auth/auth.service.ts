@@ -31,7 +31,7 @@ export class AuthService {
       `${this.apiUrl}/login`,
       request
     ).pipe(
-      map((response) => {
+      map((response) => { 
         if (response.role !== expectedRole) {
           throw new Error(
             'Please select the correct login type for this account.'

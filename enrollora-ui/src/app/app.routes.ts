@@ -17,13 +17,13 @@ export const routes: Routes = [
     data: { role: 'Administrator' },
     loadComponent: () => import('./layouts/admin-layout/admin-layout').then((m) => m.AdminLayout),
     children: [
-      {
+      { 
         path: 'dashboard',
         loadComponent: () =>
           import('./features/admin/dashboard/dashboard').then((m) => m.Dashboard),
       },
       {
-        path: 'students',
+         path: 'students',
         loadComponent: () =>
           import('./features/admin/students/student-list/student-list').then((m) => m.StudentList),
       },

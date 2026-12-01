@@ -20,6 +20,7 @@ export class TokenService {
   setRole(role: string): void {
     localStorage.setItem(this.ROLE_KEY, role);
   }
+  
 
   getRole(): string | null {
     return localStorage.getItem(this.ROLE_KEY);
